@@ -1,15 +1,16 @@
 Here listed public interface of the Typer library.
 
-Signatures are shown in [TypeScript](https://www.typescriptlang.org) typing syntax.
+Signatures are shown in [TypeScript](https://www.typescriptlang.org) 2.0 typing syntax.
+Some types and interfaces are omitted for clarity. For full definition read .d.ts file in source.
 
 ## Typer
 
 ```typescript
 interface TyperStatic {
-    COLLAPSE_START_INSIDE: number;
-    COLLAPSE_START_OUTSIDE: number;
-    COLLAPSE_END_INSIDE: number;
-    COLLAPSE_END_OUTSIDE: number;
+    readonly COLLAPSE_START_INSIDE: number;
+    readonly COLLAPSE_START_OUTSIDE: number;
+    readonly COLLAPSE_END_INSIDE: number;
+    readonly COLLAPSE_END_OUTSIDE: number;
 
     new (options: TyperOptions): Typer;
 
@@ -33,7 +34,7 @@ interface TyperStatic {
 }
 
 interface Typer {
-    element: Element;
+    readonly element: Element;
 
     canUndo(): boolean;
     canRedo(): boolean;
@@ -68,10 +69,10 @@ interface TyperOptions extends Map<any> {
 ## TyperWidget
 ```typescript
 interface TyperWidget {
-    typer: Typer;
-    id: number;
-    element: Element;
-    options: Map<any>;
+    readonly typer: Typer;
+    readonly id: number;
+    readonly element: Element;
+    readonly options: Map<any>;
 
     remove(): void;
 }
@@ -87,25 +88,25 @@ interface TyperWidgetDefinition extends Map<any> {
 ## TyperEvent
 ```typescript
 interface TyperEvent {
-    typer: Typer;
-    eventName: string;
-    widget: TyperWidget;
+    readonly typer: Typer;
+    readonly eventName: string;
+    readonly widget: TyperWidget;
 }
 ```
 ## TyperSelection
 ```typescript
 interface TyperSelection {
-    widgets: TyperWidget[];
-    editableElements: Element[];
-    paragraphElements: Element[];
-    selectedElements: Element[];
-    previousNode: TyperNode;
-    nextNode: TyperNode;
-    previousTextNode: Text;
-    nextTextNode: Text;
-    textStart: boolean;
-    textEnd: boolean;
-    isSingleEditable: boolean;
+    readonly widgets: TyperWidget[];
+    readonly editableElements: Element[];
+    readonly paragraphElements: Element[];
+    readonly selectedElements: Element[];
+    readonly previousNode: TyperNode;
+    readonly nextNode: TyperNode;
+    readonly previousTextNode: Text;
+    readonly nextTextNode: Text;
+    readonly textStart: boolean;
+    readonly textEnd: boolean;
+    readonly isSingleEditable: boolean;
 
     getSelectedElements(selector?: string): Element[];
     getEditableElements(widget: TyperWidget, selector?: string): Element[];
@@ -116,9 +117,9 @@ interface TyperSelection {
 ## TyperTransaction
 ```typescript
 interface TyperTransaction {
-    originalSelection: TyperSelection;
-    selection: TyperSelection;
-    widget: TyperWidget;
+    readonly originalSelection: TyperSelection;
+    readonly selection: TyperSelection;
+    readonly widget: TyperWidget;
 
     remove(node: Node): void;
     normalize(range?: Range | Node): void;
@@ -161,9 +162,9 @@ interface TyperNode {
 interface TyperTreeWalker extends Iterable<TyperNode> {
     new (root: TyperNode, whatToShow: number, filter?: (node: TyperNode) => number): TyperTreeWalker;
 
-    whatToShow: number;
-    filter: (node: TyperNode) => number;
-    root: TyperNode;
+    readonly whatToShow: number;
+    readonly filter: (node: TyperNode) => NodeFilterResult;
+    readonly root: TyperNode;
     currentNode: TyperNode;
 
     previousSibling(): TyperNode;
@@ -180,8 +181,8 @@ interface TyperTreeWalker extends Iterable<TyperNode> {
 interface TyperDOMNodeIterator extends Iterable<Node> {
     new (root: Node | TyperTreeWalker, whatToShow: number, filter?: (node: Node) => number): TyperDOMNodeIterator;
 
-    whatToShow: number;
-    filter: (node: Node) => number;
+    readonly whatToShow: number;
+    readonly filter: (node: Node) => NodeFilterResult;
     currentNode: Node;
 
     previousNode(): Node;
