@@ -5,6 +5,7 @@ Here listed public interface of the Typer library.
 
 Interface | Description
 --- | ---
+[`CollapseMode`](CollapseMode) | Specifies how a range is collapsed
 [`Typer`](Typer) | Provides functions to manage content
 [`Typer` (namespace)](Typer-(namespace)) | Provides constants and helper methods
 [`TyperCommand`](TyperCommand) | Action to be applied to content
