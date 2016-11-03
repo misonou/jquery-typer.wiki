@@ -5,8 +5,4 @@ interface TyperEvent {
     readonly eventName: string;
     readonly widget: TyperWidget;
 }
-
-interface TyperEventHandler {
-    (event: TyperEvent): any;
-}
 ```

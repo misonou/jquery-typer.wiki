@@ -1,5 +1,9 @@
 ```typescript
-interface TyperWidgetBase {
+interface TyperEventHandler {
+    (event: TyperEvent): any;
+}
+
+interface TyperEventReceiver {
     init?: TyperEventHandler;
     destroy?: TyperEventHandler;
     change?: TyperEventHandler;
