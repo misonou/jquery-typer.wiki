@@ -1,17 +1,17 @@
 # Topics
 
-1. **[Using Typer](Using-Typer.md)**
-   - **[Options](Options.md)**
-   - **[Commands](Commands.md)**
-   - **[Widgets](Widgets.md)**
-   - **[Customizing toolbar](Customizing-toolbar.md)**
-   - **[Working directly with content](Working-directly-with-content.md)**
+1. **[Using Typer](Using-Typer)**
+   - **[Options](Options)**
+   - **[Commands](Commands)**
+   - **[Widgets](Widgets)**
+   - **[Customizing toolbar](Customizing-toolbar)**
+   - **[Working directly with content](Working-directly-with-content)**
 
 
-1. **[Developing with Typer](Developing-with-Typer.md)**
-   - **[Writing commands](Writing-commands.md)**
-   - **[Writing widgets](Writing-widgets.md)**
+1. **[Developing with Typer](Developing-with-Typer)**
+   - **[Writing commands](Writing-commands)**
+   - **[Writing widgets](Writing-widgets)**
    - **[Writing toolbar controls](Writing-toolbar-controls)**
 
 
-1. **[API Reference](API-Reference.md)**
+1. **[API Reference](API-Reference)**
