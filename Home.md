@@ -1,6 +1,17 @@
 # Topics
 
-- [Working with Content](https://github.com/misonou/jquery-typer/wiki/Working-with-Content)
-- [Events](https://github.com/misonou/jquery-typer/wiki/Events)
-- [Extensions](https://github.com/misonou/jquery-typer/wiki/Extensions)
-- [API Reference](https://github.com/misonou/jquery-typer/wiki/API-Reference)
+1. **[Using Typer](Using-Typer.md)**
+   - **[Options](Options.md)**
+   - **[Commands](Commands.md)**
+   - **[Widgets](Widgets.md)**
+   - **[Customizing toolbar](Customizing-toolbar.md)**
+   - **[Working directly with content](Working-directly-with-content.md)**
+
+
+1. **[Developing with Typer](Developing-with-Typer.md)**
+   - **[Writing commands](Writing-commands.md)**
+   - **[Writing widgets](Writing-widgets.md)**
+   - **[Writing toolbar controls](Writing-toolbar-controls)**
+
+
+1. **[API Reference](API-Reference.md)**
