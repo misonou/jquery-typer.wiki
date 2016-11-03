@@ -1,5 +1,5 @@
 ```typescript
-interface Typer extends TyperEventReceiver {
+interface Typer {
     readonly element: Element;
 
     canUndo(): boolean;
