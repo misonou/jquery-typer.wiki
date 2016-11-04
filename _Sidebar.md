@@ -10,6 +10,7 @@
    - **[Writing commands](Writing-commands)**
    - **[Writing widgets](Writing-widgets)**
    - **[Writing toolbar controls](Writing-toolbar-controls)**
+   - **[Working with events](Working-with-events)**
 
 
 1. **[API Reference](API-Reference)**
