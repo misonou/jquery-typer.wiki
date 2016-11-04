@@ -26,8 +26,8 @@ Parameters | Description
 
 Property | Description
 --- | ---
-`whatToShow` | Gets the types of nodes that should be returned as specified in constructor.
-`filter` | Get the filter function as specified in constructor.
+`whatToShow` | Gets the types of nodes that should be returned passed to the constructor.
+`filter` | Get the filter function passed to the constructor.
 `currentNode` | Gets or sets the current node.
 
 ### Methods ###
