@@ -51,7 +51,7 @@ the combination of one or more modifier keys (`Ctrl`, `Alt` and `Shift`) with al
 Event | Represented Keystroke
 --- | ---
 `upArrow` | <kbd>↑</kbd>
-`backspace` | <kdb>⌫</kbd>
+`backspace` | <kbd>⌫</kbd>
 `ctrlA`| <kbd>⌘</kbd>+<kbd>A</kbd> or <kbd>Ctrl</kbd>+<kbd>A</kbd>
 `ctrlAltA` | <kbd>⌘</kbd>+<kbd>⌥</kbd>+<kbd>A</kbd> or <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>A</kbd>
 
