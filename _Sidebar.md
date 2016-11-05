@@ -1,8 +1,7 @@
 1. **[Using Typer](Using-Typer)**
-   - **[Options](Options)**
+   - **[Customizing editor](Customizing-editor)**
    - **[Widgets](Widgets)**
    - **[Commands](Commands)**
-   - **[Customizing toolbar](Customizing-toolbar)**
 
 
 1. **[Writing extensions](Writing-extensions)**
