@@ -1,16 +1,16 @@
 1. **[Using Typer](Using-Typer)**
    - **[Options](Options)**
-   - **[Commands](Commands)**
    - **[Widgets](Widgets)**
+   - **[Commands](Commands)**
    - **[Customizing toolbar](Customizing-toolbar)**
-   - **[Working directly with content](Working-directly-with-content)**
 
 
 1. **[Developing with Typer](Developing-with-Typer)**
-   - **[Writing commands](Writing-commands)**
-   - **[Writing widgets](Writing-widgets)**
-   - **[Writing toolbar controls](Writing-toolbar-controls)**
+   - **[Defining widgets](Defining-widgets)**
+   - **[Defining commands](Defining-commands)**
+   - **[Manipulating content](Manipulating-content)**
    - **[Working with events](Working-with-events)**
+   - **[Adding toolbar controls](Adding-toolbar-controls)**
 
 
 1. **[API Reference](API-Reference)**
