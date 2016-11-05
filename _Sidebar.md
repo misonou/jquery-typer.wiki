@@ -5,7 +5,7 @@
    - **[Customizing toolbar](Customizing-toolbar)**
 
 
-1. **[Developing with Typer](Developing-with-Typer)**
+1. **[Writing extensions](Writing-extensions)**
    - **[Defining widgets](Defining-widgets)**
    - **[Defining commands](Defining-commands)**
    - **[Manipulating content](Manipulating-content)**
