@@ -1,8 +1,4 @@
 ```typescript
-interface TyperEventHandler {
-    (event: TyperEvent, ...rest): any;
-}
-
 interface TyperEventReceiver {
     init?: TyperEventHandler;
     destroy?: TyperEventHandler;
