@@ -11,11 +11,13 @@ Interface | Description
 [`TyperCommand`](TyperCommand) | Action to be applied to content
 [`TyperDOMNodeIterator`](TyperDOMNodeIterator) | Iterates DOM nodes with content-awareness
 [`TyperEvent`](TyperEvent) | Object containing information of an event
+[`TyperEventHandler`](TyperEventHandler) | Action handling events
 [`TyperEventReceiver`](TyperEventReceiver) | Interface for event receivable object
 [`TyperNode`](TyperNode) | Represents an abstract composition of content
-[`TyperOptions`](TyperOptions) | Object specifying options to `Typer`
+[`TyperNodeType`](TyperNodeType) | Describes the nature of a node
+[`TyperOptions`](TyperOptions) | Specifies options to the editor
 [`TyperSelection`](TyperSelection) | Represents an abstract selection over rich text content
 [`TyperTransaction`](TyperTransaction) | Represents context within command invocation
 [`TyperTreeWalker`](TyperTreeWalker) | Walks over the abstract composition of content
-[`TyperWidget`](TyperWidget) | Represents instantiated component
-[`TyperWidgetDefinition`](TyperWidgetDefinition) | Defines component and its behaviors
+[`TyperWidget`](TyperWidget) | Represents instantiated widget
+[`TyperWidgetDefinition`](TyperWidgetDefinition) | Defines widget and its behaviors
