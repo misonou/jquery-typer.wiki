@@ -6,6 +6,22 @@ interface TyperOptions extends Map<any>, TyperEventReceiver {
     attributes?: string;
     historyLevel?: number;
     widgets?: TyperWidgetDefinition[];
+
+    // inherited members from TyperEventReceiver
+    init?: TyperEventHandler;
+    destroy?: TyperEventHandler;
+    change?: TyperEventHandler;
+    beforeStateChange?: TyperEventHandler;
+    stateChange?: TyperEventHandler;
+    focusin?: TyperEventHandler;
+    focusout?: TyperEventHandler;
+
+    widgetInit?: TyperEventHandler;
+    widgetDestory?: TyperEventHandler;
+    widgetFocusin?: TyperEventHandler;
+    widgetFocusout?: TyperEventHandler;
+
+    [name: string]: TyperEventHandler;
 }
 ```
 
