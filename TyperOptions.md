@@ -8,3 +8,16 @@ interface TyperOptions extends Map<any>, TyperEventReceiver {
     widgets?: TyperWidgetDefinition[];
 }
 ```
+
+Specifies options that is passed to the editor to control its behaviors. See also [TyperEventReceiver](TyperEventReceiver).
+
+### Properties ###
+
+Property | Description
+--- | ---
+`attributes` | Specifies whitespace-seperated list of attribute names allowed.
+`controlClasses` | Specifies whitespace-seperated list of CSS classes that is only for editing purpose and are stripped when formatting content to HTML.
+`controlElements` | Specifies a jQuery selector that marks certain elements as inserted for editing purpose and are stripped when formatting content to HTML.
+`element` | Specifies the element that the editor is instantiated with. The element and its content will become editable.
+`historyLevel` | Specifies maximum number of snapshots stored.
+`widgets` | Specifies widgets that are not predefined in `Typer.widgets`.

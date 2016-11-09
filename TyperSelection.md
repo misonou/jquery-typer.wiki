@@ -19,3 +19,13 @@ interface TyperSelection {
     createDOMNodeIterator(whatToShow: number, filter?: (node: Node) => NodeFilterResult): TyperDOMNodeIterator;
 }
 ```
+
+### Properties ###
+
+Property | Description
+--- | ---
+
+### Methods ###
+
+Method | Description
+--- | ---

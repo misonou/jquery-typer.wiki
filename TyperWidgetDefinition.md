@@ -7,7 +7,7 @@ interface TyperWidgetDefinition extends TyperEventReceiver {
 }
 ```
 
-Describes a widget and how it behaves. This interface is mainly used by widget developer.
+Describes a widget and how it behaves. This interface is mainly used by widget developer. See also [TyperEventReceiver](TyperEventReceiver).
 
 ### Properties ###
 
@@ -17,5 +17,3 @@ Property | Description
 `editable` | A jQuery selector that anything matched inside the widget element will be considered as an editable area.
 `inline` | Indicates if the widget can be put inside paragraphs.
 `commands` | Commands available when the widget is focused.
-
-See also [TyperEventReceiver](TyperEventReceiver).

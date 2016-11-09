@@ -23,3 +23,13 @@ interface TyperTransaction {
     select(start: Range, end: Range): void;
 }
 ```
+
+### Properties ###
+
+Property | Description
+--- | ---
+
+### Methods ###
+
+Method | Description
+--- | ---
