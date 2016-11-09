@@ -20,6 +20,9 @@ interface TyperWidgetDefinition extends TyperEventReceiver {
     widgetFocusout?: TyperEventHandler;
 
     [name: string]: TyperEventHandler;
+
+    // inherited members from Map<any>
+    [name: string]: any;
 }
 ```
 
