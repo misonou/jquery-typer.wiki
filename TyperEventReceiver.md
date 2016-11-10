@@ -1,5 +1,5 @@
 ```typescript
-interface TyperEventReceiver {
+interface TyperEventReceiver extends Map<TyperEventHandler> {
     init?: TyperEventHandler;
     destroy?: TyperEventHandler;
     change?: TyperEventHandler;
@@ -7,13 +7,10 @@ interface TyperEventReceiver {
     stateChange?: TyperEventHandler;
     focusin?: TyperEventHandler;
     focusout?: TyperEventHandler;
-
     widgetInit?: TyperEventHandler;
     widgetDestory?: TyperEventHandler;
     widgetFocusin?: TyperEventHandler;
     widgetFocusout?: TyperEventHandler;
-
-    [name: string]: TyperEventHandler;
 }
 ```
 

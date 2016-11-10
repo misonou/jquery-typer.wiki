@@ -1,6 +1,6 @@
 ```typescript
-interface TyperWidgetDefinition extends TyperEventReceiver {
-    element?: string;
+interface TyperWidgetDefinition extends Map<any>, TyperEventReceiver {
+    element?: string | Element;
     editable?: string;
     inline?: boolean;
     commands?: Map<TyperCommand>;
