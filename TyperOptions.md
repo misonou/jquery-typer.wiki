@@ -6,6 +6,25 @@ interface TyperOptions extends Map<any>, TyperEventReceiver {
     attributes?: string;
     historyLevel?: number;
     widgets?: TyperWidgetDefinition[];
+
+    // inherited members from TyperEventReceiver
+    init?: TyperEventHandler;
+    destroy?: TyperEventHandler;
+    change?: TyperEventHandler;
+    beforeStateChange?: TyperEventHandler;
+    stateChange?: TyperEventHandler;
+    focusin?: TyperEventHandler;
+    focusout?: TyperEventHandler;
+
+    widgetInit?: TyperEventHandler;
+    widgetDestory?: TyperEventHandler;
+    widgetFocusin?: TyperEventHandler;
+    widgetFocusout?: TyperEventHandler;
+
+    [name: string]: TyperEventHandler;
+
+    // inherited members from Map<any>
+    [name: string]: any;
 }
 ```
 
@@ -21,3 +40,4 @@ Property | Description
 `element` | Specifies the element that the editor is instantiated with. The element and its content will become editable.
 `historyLevel` | Specifies maximum number of snapshots stored.
 `widgets` | Specifies widgets that are not predefined in `Typer.widgets`.
+`[name: string]` | Specifies event handlers or options passed to widgets.

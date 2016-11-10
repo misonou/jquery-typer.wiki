@@ -4,6 +4,22 @@ interface TyperWidgetDefinition extends Map<any>, TyperEventReceiver {
     editable?: string;
     inline?: boolean;
     commands?: Map<TyperCommand>;
+
+    // inherited members from TyperEventReceiver
+    init?: TyperEventHandler;
+    destroy?: TyperEventHandler;
+    change?: TyperEventHandler;
+    beforeStateChange?: TyperEventHandler;
+    stateChange?: TyperEventHandler;
+    focusin?: TyperEventHandler;
+    focusout?: TyperEventHandler;
+
+    widgetInit?: TyperEventHandler;
+    widgetDestory?: TyperEventHandler;
+    widgetFocusin?: TyperEventHandler;
+    widgetFocusout?: TyperEventHandler;
+
+    [name: string]: TyperEventHandler;
 }
 ```
 
