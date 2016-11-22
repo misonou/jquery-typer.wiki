@@ -4,6 +4,15 @@ interface TyperStatic {
     readonly COLLAPSE_START_OUTSIDE: CollapseModeIntValue;
     readonly COLLAPSE_END_INSIDE: CollapseModeIntValue;
     readonly COLLAPSE_END_OUTSIDE: CollapseModeIntValue;
+    readonly NODE_WIDGET: TyperNodeType;
+    readonly NODE_EDITABLE: TyperNodeType;
+    readonly NODE_PARAGRAPH: TyperNodeType;
+    readonly NODE_OUTER_PARAGRAPH: TyperNodeType;
+    readonly NODE_INLINE: TyperNodeType;
+    readonly NODE_EDITABLE_INLINE: TyperNodeType;
+    readonly NODE_SHOW_EDITABLE: TyperNodeType;
+    readonly ZWSP: string;
+    readonly ZWSP_ENTITY: string;
 
     new (options: TyperOptions): Typer;
 

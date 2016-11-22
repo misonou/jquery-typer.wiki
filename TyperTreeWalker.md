@@ -1,7 +1,5 @@
 ```typescript
 interface TyperTreeWalker extends Iterable<TyperNode> {
-    new (root: TyperNode, whatToShow: number, filter?: (node: TyperNode) => NodeFilterResult): TyperTreeWalker;
-
     readonly whatToShow: number;
     readonly filter: (node: TyperNode) => NodeFilterResult;
     readonly root: TyperNode;

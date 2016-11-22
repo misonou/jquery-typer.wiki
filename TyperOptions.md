@@ -15,13 +15,10 @@ interface TyperOptions extends Map<any>, TyperEventReceiver {
     stateChange?: TyperEventHandler;
     focusin?: TyperEventHandler;
     focusout?: TyperEventHandler;
-
     widgetInit?: TyperEventHandler;
     widgetDestory?: TyperEventHandler;
     widgetFocusin?: TyperEventHandler;
     widgetFocusout?: TyperEventHandler;
-
-    [name: string]: TyperEventHandler;
 
     // inherited members from Map<any>
     [name: string]: any;
