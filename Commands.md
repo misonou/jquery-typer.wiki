@@ -19,7 +19,7 @@ Commands may also be invoked through keyboard shortcut it such keystroke is defi
 ## Built-in commands ##
 
 Commands | Keyboard Shortcut
---- | --- | ---
+--- | ---
 applyClass | -
 bold | <kbd>Ctrl</kbd>+<kbd>B</kbd>
 createLink | -
