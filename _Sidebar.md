@@ -1,6 +1,6 @@
 
 1. **Introduction**
-   - [Options](Options)
+   - [Creating editor](Creating-editor)
    - [Widgets](Widgets)
    - [Events](Events)
    - [Initializing and persisting content](Initializing-and-persisting-content)
