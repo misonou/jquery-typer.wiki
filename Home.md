@@ -33,9 +33,9 @@ For more information for controlling the editor, see the following topics.
 
 1. **Introduction**
    - [Creating editor](Creating-editor)
+   - [Initializing and persisting content](Initializing-and-persisting-content)
    - [Widgets](Widgets)
    - [Events](Events)
-   - [Initializing and persisting content](Initializing-and-persisting-content)
 
 1. **Content editing**
    - [Selecting content](Selecting-content)
