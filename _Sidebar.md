@@ -3,6 +3,7 @@
    - [Options](Options)
    - [Widgets](Widgets)
    - [Events](Events)
+   - [Edited content](Edited-content)
 
 1. **Content editing**
    - [Selecting content](Selecting-content)
@@ -16,6 +17,7 @@
 1. **Extending Typer**
    - [Writing widgets](Writing-widgets)
    - [Writing commands](Writing-commands)
+   - [Editing styles](Editing-styles)
    - [Extending toolbar](Extending-toolbar)
    - [Interactive control using canvas](Interactive-control-using-canvas)
 

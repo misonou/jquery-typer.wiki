@@ -3,7 +3,7 @@ Widgets can listen user input and content changes made and thus can do extra stu
 override default behaviors.
 
 There are two types of widget:
-1. **Static widget**: listens to user input and other events globally;
+1. **Editor widget**: listens to user input and other events globally;
 2. **Content widget**: represent content inside the editor that needs speical handling like images and tables, and can further distinguished as **block** and **inline** widget.
 
 ## Content widgets
