@@ -1,18 +1,34 @@
-Typer provides standardized behaviors on editing texts and paragraphs cross major browsers
-and keep resulting HTML markup clean so that post-edited CSS styling can be easily done
-to adapt to difference layout and media.
-
-### Working with existing content
-
-Existing content can be directly contained in the editable container without special handling. Content normalization will be done while the editor is initialized.
+Existing content, if any, can be directly contained in the editable container without special handling. Otherwise an empty element is fine.
 
 However, content can also be replaced by `typer.setValue()` at a later moment.
 
-### Persisting edited content
+```javascript
+console.log(elmWithContent.innerHTML);
+// <p>My content.</p>
+var typer = new Typer(elmWithContent);
+
+var typer = new Typer(elmWithoutContent);
+typer.setValue('<p>My content.</p>');
+console.log(elmWithoutContent.innerHTML);
+// <p>My content.</p>
+```
 
 When persistence of user edited content is required, always persist the value returned from `typer.getValue()` instead of directly using the inner HTML markup of the element.
 
+```javascript
+console.log(element.innerHTML); 
+// <p><a href="index.html" style="cursor:text;">Link</a></p>
+console.log(typer.getValue());
+// <p><a href="index.html">Link</a></p>
+```
+
+Below are the reasons why.
+
 ## Normalization
+
+Typer provides standardized behaviors on editing texts and paragraphs cross major browsers
+and keep resulting HTML markup clean so that post-edited CSS styling can be easily done
+to adapt to difference layout and media.
 
 ### Paragraphs
 
@@ -49,10 +65,3 @@ No more crappy `<span style="font-weight:normal;">` stuff messing with your styl
 
 Instead, inline styles are solely reserved for editing purpose.
 This allows content can be fully re-styled under different layouts or media.
-
-```javascript
-console.log(element.innerHTML); 
-// <p><a href="index.html" style="cursor:text;">Link</a></p>
-console.log(typer.getValue());
-// <p><a href="index.html">Link</a></p>
-```

@@ -3,7 +3,7 @@
    - [Options](Options)
    - [Widgets](Widgets)
    - [Events](Events)
-   - [Edited content](Edited-content)
+   - [Initializing and persisting content](Initializing-and-persisting-content)
 
 1. **Content editing**
    - [Selecting content](Selecting-content)
