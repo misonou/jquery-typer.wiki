@@ -1,21 +1,31 @@
 Events can be listened on editor level or widget level.
-Below lists out standard events ad their behaviors on different target: 
+Below lists out standard events ad their behaviors on different target:
 
 Event | Editor / Static Widget | Content Widget
 --- | --- | ---
 `init` | When editor is initialized | When widget is initialized
 `destroy` | - | When widget is removed
-`change` | When content is changed after last snapshot | (Same)
+`contentChange` | When content is changed | (Same)
 `beforeStateChange` | Before `stateChange` event | (Same)
-`stateChange` | When content or selection is changed | (Same)
+`stateChange` | When selection is changed | (Same)
 `focusin` | When editor is focused | When widget is directly selected
 `focusout` | When focus leaves editor | When widget is no longer directly selected
 `widgetInit` | When widget is initialized | -
 `widgetDestory` | When widget is removed | -
-`widgetFocusin` | When widget is directly selected | -
-`widgetFocusout` | When widget is no longer directly selected | -
+`click` | When text content is clicked | When widget is clicked
+`dblclick` | When text content is double clicked | When widget is double clicked
 
-### Keystoke events
+### Preventable events
+
+Event | Description
+--- | ---
+`keystroke` | Fired when the shortcut 
+`textInput` |
+`extract` |
+`receive` |
+`mousewheel` |
+
+### Shortcut events
 
 Other than standard events, all event receivers can listen arbitrary keystoke events.
 
