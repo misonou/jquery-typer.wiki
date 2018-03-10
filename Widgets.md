@@ -29,3 +29,7 @@ content with rigid structure (e.g. table) since only paragraphs and texts are pr
 ### Editable regions
 
 A content widget can also define which parts of the visual content can be edited.
+
+### Commands
+
+TBD
