@@ -14,7 +14,9 @@ typer.canUndo(); // false
 
 setTimeout(function () {
     typer.canUndo(); // true
+    typer.undo();    // revert back to init state
+
+    typer.canRedo(); // true
+    typer.redo();    // back to latest state
 });
 ```
-
-
