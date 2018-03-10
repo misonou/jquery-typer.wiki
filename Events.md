@@ -48,4 +48,4 @@ Other than standard events, all event receivers can listen arbitrary keystoke ev
 A listenable keystoke event can be one of the non-alphanumeric keys listed below or
 the combination of one or more modifier keys (`Ctrl`, `Alt` and `Shift`) with alphanumeric and non-alphanumeric keys.
 
-See more in [Shortcuts](https://github.com/misonou/jquery-typer/wiki/Shortcuts)
+See more in [Shortcuts](https://github.com/misonou/jquery-typer/wiki/Shortcuts).
