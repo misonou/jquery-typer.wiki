@@ -9,9 +9,6 @@ var t2 = new Typer({ /* ... */ formatting: false });
 t2.hasCommand('formatting'); //false
 ```
 
-If a command is defined by a static widget, it is available anywhere in the editable area.
-Otherwise it is available only if the current selection is entirely inside the widget.
-
 Commands are in such a way that, semantic operation can be handled different as per needed.
 
 ```javascript
@@ -24,19 +21,28 @@ Typer.widgets.myBold = {
 };
 ```
 
+Commands can also be enabled or disabled alongside with widgets.
 
-## Keyboard shortcut
+```javascript
+// Ctrl+B will have no effects even the shortcut is defined
+new Typer({
+    inlineStyle: false
+});
+```
 
-Commands can be invoked through keyboard shortcuts.
-See also [Shortcuts](https://github.com/misonou/jquery-typer/wiki/Shortcuts).
+## Invoking command
 
-## Invoking command by script
-
-Commands can also be invoked by API.
+Commands can also be invoked by [keyboard shortcuts](https://github.com/misonou/jquery-typer/wiki/Shortcuts)  
+or `typer.invoke()`.
 
 ```javascript
 typer.invoke('bold');
 ```
+
+## Availability
+
+If a command is defined in editor options or in editor widgets, it is available anywhere in the editable area.
+Otherwise it is available only if the text cursor or selection is inside the widget.
 
 ## Built-in commands
 
