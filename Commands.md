@@ -12,11 +12,33 @@ t2.hasCommand('formatting'); //false
 If a command is defined by a static widget, it is available anywhere in the editable area.
 Otherwise it is available only if the current selection is entirely inside the widget.
 
-## Keyboard shortcut ##
+Commands are in such a way that, semantic operation can be handled different as per needed.
 
-Commands may also be invoked through keyboard shortcut it such keystroke is defined to invoke that command.
+```javascript
+Typer.widgets.myBold = {
+    commands: {
+        bold: function (e) {
+            // apply class instead of wrapping with <b>
+        }
+    }
+};
+```
 
-## Built-in commands ##
+
+## Keyboard shortcut
+
+Commands can be invoked through keyboard shortcuts.
+See also [Shortcuts](https://github.com/misonou/jquery-typer/wiki/Shortcuts).
+
+## Invoking command by script
+
+Commands can also be invoked by API.
+
+```javascript
+typer.invoke('bold');
+```
+
+## Built-in commands
 
 Commands | Keyboard Shortcut
 --- | ---
