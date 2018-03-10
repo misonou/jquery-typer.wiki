@@ -32,7 +32,7 @@ new Typer({
 
 ## Invoking command
 
-Commands can also be invoked by [keyboard shortcuts](https://github.com/misonou/jquery-typer/wiki/Shortcuts)  
+Commands can also be invoked by [keyboard shortcuts](https://github.com/misonou/jquery-typer/wiki/Shortcuts)
 or `typer.invoke()`.
 
 ```javascript
