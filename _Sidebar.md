@@ -3,7 +3,7 @@
 
 1. **Introduction**
    - [Creating editor](Creating-editor)
-   - [Initializing and persisting content](Initializing-and-persisting-content)
+   - [Putting and saving content](Putting-and-saving-content)
    - [Widgets](Widgets)
    - [Events](Events)
    - [Shortcuts](Shortcuts)
