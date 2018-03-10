@@ -6,15 +6,14 @@
    - [Initializing and persisting content](Initializing-and-persisting-content)
    - [Widgets](Widgets)
    - [Events](Events)
+   - [Shortcuts](Shortcuts)
+   - [History](History)
 
-1. **Content editing**
+1. **Working with content**
    - [Selecting content](Selecting-content)
    - [Commands](Commands)
-   - [Shortcuts](Shortcuts)
-   - [Working with content](Working-with-content)
    - [Working with widget](Working-with-widget)
    - [Manipulate DOM directly](Manipulate-DOM-directly)
-   - [History](History)
 
 1. **Extending Typer**
    - [Writing widgets](Writing-widgets)
