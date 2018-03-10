@@ -6,12 +6,12 @@
    - [Putting and saving content](Putting-and-saving-content)
    - [Widgets](Widgets)
    - [Events](Events)
+   - [Commands](Commands) 
    - [Shortcuts](Shortcuts)
    - [History](History)
 
 1. **Working with content**
    - [Selecting content](Selecting-content)
-   - [Commands](Commands)
    - [Working with widget](Working-with-widget)
    - [Manipulate DOM directly](Manipulate-DOM-directly)
 
