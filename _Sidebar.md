@@ -11,7 +11,8 @@
    - [History](History)
 
 1. **Working with content**
-   - [Selecting content](Selecting-content)
+   - [Selection and text cursor](Selection-and-text-cursor)
+   - [Inserting and deleting content](Inserting-and-deleting-content)
    - [Working with widget](Working-with-widget)
    - [Manipulate DOM directly](Manipulate-DOM-directly)
 
