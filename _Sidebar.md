@@ -14,7 +14,6 @@
    - [Selection and text cursor](Selection-and-text-cursor)
    - [Inserting and deleting content](Inserting-and-deleting-content)
    - [Working with widget](Working-with-widget)
-   - [Manipulate DOM directly](Manipulate-DOM-directly)
 
 1. **Extending Typer**
    - [Writing widgets](Writing-widgets)
